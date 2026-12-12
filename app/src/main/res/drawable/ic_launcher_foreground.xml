@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LedgUR mark: an open ledger book with a bold "L" stroke. Safe zone is the centre 66dp of 108dp. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- left page -->
+    <path
+        android:fillColor="#F4EFE2"
+        android:pathData="M30,36 L52,40 L52,74 L30,70 Z" />
+    <!-- right page -->
+    <path
+        android:fillColor="#E6DFCB"
+        android:pathData="M56,40 L78,36 L78,70 L56,74 Z" />
+    <!-- ledger lines on right page -->
+    <path
+        android:strokeColor="#0F3D3E"
+        android:strokeWidth="1.6"
+        android:pathData="M60,48 L74,45.5 M60,54 L74,51.5 M60,60 L74,57.5 M60,66 L70,64.3" />
+    <!-- the L -->
+    <path
+        android:fillColor="#E8A33D"
+        android:pathData="M35,44 L41,45 L41,62 L49,63.4 L49,68 L35,65.6 Z" />
+</vector>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LedgUR</string>
+    <string name="capture_service_label">LedgUR transaction capture</string>
+</resources>
